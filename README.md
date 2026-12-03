@@ -1,6 +1,6 @@
-# ChatGPT Consumer vs. OpenAI Responses API: AI Shopping Visibility Üzerine Bir Saha Araştırması
+# ChatGPT'nin Alışveriş Önerileri, OpenAI API ile Ölçülebilir mi?
 
-**ChatGPT'nin Alışveriş Önerileri, OpenAI API ile Ölçülebilir mi?**
+**ChatGPT Consumer vs. OpenAI Responses API: AI Shopping Visibility Üzerine Bir Saha Araştırması**
 
 Türkiye · Sırt çantaları · 10 alışveriş senaryosu · 60 yanıt · 2–3 Aralık 2026
 
