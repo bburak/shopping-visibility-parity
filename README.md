@@ -5,6 +5,7 @@
 Türkiye · Sırt çantaları · 10 alışveriş senaryosu · 60 yanıt · 2–3 Aralık 2026
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/bb9c88ce-07fc-4225-b50b-88bf758e64c6" />
 
 Bir müşteri yeni bir sırt çantası almak istiyor. Arama motoruna ürün isimleri yazmak yerine ChatGPT'ye şunu soruyor:
 
@@ -29,6 +30,9 @@ Commerce Readiness araştırması kapsamında, yeni bir ölçüm ürünü geliş
 | Bir alışveriş senaryosundaki marka görünürlük oranları arasındaki ortalama mutlak fark | 33,3 yüzde puanı |
 
 Bir başka deyişle, her alışveriş senaryosunda iki ortamın önerdiği tüm farklı markalar arasında ortak kalanların oranı ortalamada yarıdan az. Belirli modellere indiğimizde ise bu oran yaklaşık dörtte bire düşüyor. Bu bir doğruluk ya da satış başarısı oranı değil; yanıt çiftlerindeki öneri kümelerinin benzerliği (Jaccard) ölçüsü. İlk öneri karşılaştırması ise listede ilk yer alan ürüne dayanıyor, asistanın metnin sonunda belirttiği favoriye değil.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/60d9baf3-920d-4507-8533-d7d8efcd11b9" />
+
 
 Farkın ticari anlamı daha somut: güvenli laptop çantası arayan müşteriler için **Mark Ryden**, gerçek ChatGPT testlerinin üçünden ikisinde önerildi. API'nin üç yanıtında ise hiç önerilmedi. Aynı senaryoda Samsonite tam tersi bir dağılım gösterdi.
 
